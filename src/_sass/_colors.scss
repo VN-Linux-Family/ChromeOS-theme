@@ -44,26 +44,28 @@
 
 //
 // Basic colors
+// CaramOS: the green accent and green-grey surfaces of CaramOS's default look (caramos-looks,
+// docs/superpowers/specs/2026-12-15-new-default-look-design.md); the rest is upstream's.
 //
 
-$primary-dark:                          #1A73E8;
-$primary-light:                         #8AB4F8;
+$primary-dark:                          #2B6A44; // CaramOS green (light)
+$primary-light:                         #327A50; // CaramOS green (dark)
 $primary:                               if($variant == 'light', $primary-dark, $primary-light);
 
-$background:                            if($variant == 'light', #F2F2F2, #212121);
-$surface:                               if($variant == 'light', #FFFFFF, #3C3C3C);
-$base:                                  if($variant == 'light', #FFFFFF, #2C2C2C); // semi-surface with 1dp elevation
-$base-alt:                              if($variant == 'light', #FAFAFA, #2C2C2C);
+$background:                            if($variant == 'light', #F3F6F4, #212622);
+$surface:                               if($variant == 'light', #FFFFFF, #2C332E);
+$base:                                  if($variant == 'light', #FFFFFF, #1B1F1C); // semi-surface with 1dp elevation
+$base-alt:                              if($variant == 'light', #F7F9F7, #1E2320);
 
 $os-background:                         #212121;
 $tooltip:                               rgba(#616161, 0.9);
 $scrim:                                 rgba(black, 0.6);
 $scrim-alt:                             rgba(black, 0.3);
 $scrim-inverse:                         rgba(white, 0.1);
-$titlebar:                              if($topbar == 'dark', #282828, #E0E0E0);
-$titlebar-backdrop:                     if($topbar == 'dark', #242424, #D6D6D6);
-$titlebar-decoration:                   if($topbar == 'dark', #242424, #C8C8C8);
-$titlebar-decoration-backdrop:          if($topbar == 'dark', #202020, #BFBFBF);
+$titlebar:                              if($topbar == 'dark', #262B27, #EEF3EF);
+$titlebar-backdrop:                     if($topbar == 'dark', #212522, #F6F8F6);
+$titlebar-decoration:                   if($topbar == 'dark', #262B27, #EEF3EF);
+$titlebar-decoration-backdrop:          if($topbar == 'dark', #212522, #F6F8F6);
 
 @if $variant == 'light' and $topbar == 'dark' {
   $titlebar:                            #383838;
