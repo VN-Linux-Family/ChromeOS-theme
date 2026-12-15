@@ -51,6 +51,8 @@
 $primary-dark:                          #2B6A44; // CaramOS green (light)
 $primary-light:                         #327A50; // CaramOS green (dark)
 $primary:                               if($variant == 'light', $primary-dark, $primary-light);
+// CaramOS: a lighter green for green text and icons on the dark surfaces (#327A50 is for fills under white text).
+$primary-text:                          if($variant == 'light', $primary, #8FD3A8);
 
 $background:                            if($variant == 'light', #F3F6F4, #212622);
 $surface:                               if($variant == 'light', #FFFFFF, #2C332E);
@@ -81,7 +83,7 @@ $panel-solid:                           if($topbar == 'dark', #1F1F1F, #CCCCCC);
 // Misc colors
 //
 
-$link:                                  $primary;
+$link:                                  $primary-text;
 $link-visited:                          if($variant == 'light', $purple-500, $purple-200);
 
 $warning:                               if($variant == 'light', #F4B400, #FDD633);

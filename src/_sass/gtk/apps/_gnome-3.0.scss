@@ -201,7 +201,7 @@
 
   &.used {
     background-color: $primary;
-    color: $primary;
+    color: $primary-text;
   }
 
   &.free {
@@ -443,9 +443,9 @@ frame.gedit-map-frame > border {
 
   &:selected {
     background-color: $overlay-checked;
-    color: $primary;
+    color: $primary-text;
 
-    image, label { color: $primary; }
+    image, label { color: $primary-text; }
   }
 }
 

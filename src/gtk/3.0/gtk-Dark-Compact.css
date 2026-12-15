@@ -111,7 +111,7 @@
 
 .view:selected {
   background-color: alpha(currentColor, 0.06);
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 .view:selected:hover {
@@ -1060,7 +1060,7 @@ button.color {
  * Links *
  *********/
 *:link {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 *:visited {
@@ -1068,7 +1068,7 @@ button.color {
 }
 
 button.link:link, button.link:link:focus, button.link:link:hover, button.link:link:active {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 button.link:visited, button.link:visited:focus, button.link:visited:hover, button.link:visited:active {
@@ -1845,7 +1845,7 @@ treeview.view.expander:checked {
 }
 
 treeview.view.expander:selected {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 treeview.view.expander:hover, treeview.view.expander:active {
@@ -1913,7 +1913,7 @@ treeview.view header.button.dnd {
   box-shadow: none;
   background-color: #1B1F1C;
   background-clip: border-box;
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 treeview.view acceleditor > label {
@@ -2621,7 +2621,7 @@ switch:focus:hover slider {
 
 switch:checked slider {
   background-color: #327A50;
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 /*************************
@@ -2681,7 +2681,7 @@ radio {
 check:checked, check:indeterminate,
 radio:checked,
 radio:indeterminate {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 check:checked:disabled, check:indeterminate:disabled,
@@ -2846,7 +2846,7 @@ treeview.view radio:disabled {
 treeview.view check:checked, treeview.view check:indeterminate,
 treeview.view radio:checked,
 treeview.view radio:indeterminate {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 treeview.view check:checked:disabled, treeview.view check:indeterminate:disabled,
@@ -2933,7 +2933,7 @@ scale slider {
   background-position: center;
   background-size: auto, 1000% 1000%;
   border-radius: 50%;
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 scale slider {
@@ -3418,7 +3418,7 @@ row:selected:disabled label {
 }
 
 .app-notification button.text-button:not(:disabled) {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 .app-notification.frame,
@@ -3549,7 +3549,7 @@ messagedialog.csd .dialog-action-box button:not(:last-child) {
 }
 
 messagedialog.csd .dialog-action-box button:not(:disabled) {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 messagedialog.csd .dialog-action-box button.destructive-action:not(:disabled) {
@@ -3634,7 +3634,7 @@ stacksidebar.sidebar row {
 
 stacksidebar.sidebar row:selected {
   background-color: alpha(currentColor, 0.1);
-  color: #327A50;
+  color: #8FD3A8;
   font-weight: 500;
 }
 
@@ -3685,12 +3685,12 @@ placessidebar.sidebar row > revealer {
 
 placessidebar.sidebar row:selected {
   background-color: alpha(currentColor, 0.1);
-  color: #327A50;
+  color: #8FD3A8;
   font-weight: 500;
 }
 
 placessidebar.sidebar row:selected image.sidebar-icon {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 placessidebar.sidebar row:disabled {
@@ -3722,11 +3722,11 @@ placessidebar.sidebar row.sidebar-placeholder-row {
 }
 
 placessidebar.sidebar row.sidebar-new-bookmark-row {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 placessidebar.sidebar row.sidebar-new-bookmark-row image.sidebar-icon {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 placessidebar.sidebar row:drop(active) {
@@ -3821,7 +3821,7 @@ infobar.info > revealer > box, infobar.info:backdrop > revealer > box {
 }
 
 infobar.info > revealer > box button, infobar.info > revealer > box button.text-button:not(:disabled), infobar.info:backdrop > revealer > box button, infobar.info:backdrop > revealer > box button.text-button:not(:disabled) {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 infobar.action > revealer > box, infobar.action:backdrop > revealer > box, infobar.question > revealer > box, infobar.question:backdrop > revealer > box {
@@ -4056,7 +4056,7 @@ XfdesktopIconView.view:active, calendar.raven-calendar:selected, .budgie-popover
 }
 
 .nemo-window .view selection, .nemo-window .view:selected, .nautilus-window .view selection, .nautilus-window .view:selected, .nautilus-window flowboxchild:selected .icon-item-background, flowbox flowboxchild:selected {
-  color: #327A50;
+  color: #8FD3A8;
   background-color: rgba(50, 122, 80, 0.2);
 }
 
@@ -4074,7 +4074,7 @@ entry selection, spinbutton:not(.vertical) selection {
  * Touch Copy & Paste *
  **********************/
 cursor-handle {
-  color: #327A50;
+  color: #8FD3A8;
   -gtk-icon-source: -gtk-recolor(url("assets/scalable/cursor-handle-symbolic.svg"));
 }
 
@@ -4152,7 +4152,7 @@ button.emoji-section {
 }
 
 button.emoji-section:checked {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 button.emoji-section:not(:last-child) {
@@ -4378,7 +4378,7 @@ popover.emoji-completion .emoji:hover {
 
 .disk-space-display.used {
   background-color: #327A50;
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 .disk-space-display.free {
@@ -4602,11 +4602,11 @@ window.background.csd stack stack stack frame > list row.activatable:only-child,
 
 .tweak-category:selected, hdyleaflet > box.vertical > scrolledwindow.view > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected, leaflet > box.vertical > scrolledwindow.view > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected {
   background-color: alpha(currentColor, 0.1);
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 .tweak-category:selected image, hdyleaflet > box.vertical > scrolledwindow.view > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected image, leaflet > box.vertical > scrolledwindow.view > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected image, .tweak-category:selected label, hdyleaflet > box.vertical > scrolledwindow.view > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected label, leaflet > box.vertical > scrolledwindow.view > viewport.frame list:not(.view):not(.tweak-group) row.activatable:selected label {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 .tweak-categories {
@@ -9854,7 +9854,7 @@ window.background.chromium > button {
 }
 
 window.background.chromium > button {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 window.background.chromium > button:disabled {
@@ -9871,7 +9871,7 @@ window.background.chromium headerbar button:active {
 }
 
 window.background.chromium spinner {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 window.background.chromium textview.view {
@@ -10162,7 +10162,7 @@ UnityPanelWidget:backdrop,
 .menu IdoPlaybackMenuItem.menuitem:active {
   -gtk-icon-source: -gtk-icontheme("process-working-symbolic");
   animation: spin 1s linear infinite;
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 /**************
@@ -10428,7 +10428,7 @@ na-tray-applet {
 }
 
 .brisk-menu .categories-list button:checked {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 .brisk-menu .session-button {
@@ -10609,7 +10609,7 @@ na-tray-applet {
 }
 
 .lock-dialog button:not(:disabled) {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 /* multimedia OSD */
@@ -11494,7 +11494,7 @@ window.background.csd.thunar > grid.horizontal > paned.horizontal > scrolledwind
 }
 
 #buttonbox_frame button:not(:disabled) {
-  color: #327A50;
+  color: #8FD3A8;
 }
 
 /********

@@ -79,7 +79,7 @@
   button {
     @extend %button-flat;
 
-    &:not(:disabled) { color: $primary; }
+    &:not(:disabled) { color: $primary-text; }
   }
 }
 
