@@ -100,7 +100,7 @@
 
   &:selected {
     background-color: $overlay-selected;
-    color: $primary;
+    color: $primary-text;
 
     &:hover {
       background-color: $overlay-active;
@@ -1550,7 +1550,7 @@ treeview.view {
 
     &:checked { -gtk-icon-transform: unset; }
 
-    &:selected { color: $primary; }
+    &:selected { color: $primary-text; }
 
     &:hover, &:active { color: $text; }
 
@@ -1605,7 +1605,7 @@ treeview.view {
     box-shadow: none;
     background-color: $base;
     background-clip: border-box;
-    color: $primary;
+    color: $primary-text;
   }
 
   acceleditor > label { background-color: $primary; } // see tests/testaccel to test
@@ -1798,7 +1798,7 @@ popover.background {
     padding: 0 8px;
     border-radius: $corner-radius;
 
-    // &:checked { color: $primary; }
+    // &:checked { color: $primary-text; }
   }
 
   separator { margin: 4px 0; }
@@ -2234,7 +2234,7 @@ switch {
 
   &:checked slider {
     background-color: $primary;
-    color: $primary;
+    color: $primary-text;
   }
 
   row:selected & { }
@@ -2296,7 +2296,7 @@ radio {
   @extend %circular-button;
 
   &:checked, &:indeterminate {
-    color: $primary;
+    color: $primary-text;
 
     &:disabled { color: $text-secondary-disabled; }
   }
@@ -2439,7 +2439,7 @@ treeview.view radio {
 
     &:disabled { color: $text-secondary-disabled; }
 
-    &:checked, &:indeterminate { color: $primary; }
+    &:checked, &:indeterminate { color: $primary-text; }
 
     &:checked:disabled, &:indeterminate:disabled { color: $text-secondary-disabled; }
   }
@@ -2539,7 +2539,7 @@ scale {
     background-position: center;
     background-size: auto, 1000% 1000%;
     border-radius: 50%;
-    color: $primary;
+    color: $primary-text;
 
     @each $s, $as in ('', ''),
                      (':disabled', '-disabled') {
@@ -2957,7 +2957,7 @@ row {
   button {
     @extend %button-flat;
 
-    &.text-button:not(:disabled) { color: $primary; }
+    &.text-button:not(:disabled) { color: $primary-text; }
   }
 
   &.frame,
@@ -3063,7 +3063,7 @@ messagedialog { // Message Dialog styling
 
         &:not(:last-child) { margin-right: $container-padding; }
 
-        &:not(:disabled) { color: $primary; }
+        &:not(:disabled) { color: $primary-text; }
 
         // &.suggested-action:not(:disabled) { color: $suggested; }
 
@@ -3177,7 +3177,7 @@ stacksidebar.sidebar {
 
     &:selected {
       background-color: $overlay-checked;
-      color: $primary;
+      color: $primary-text;
       font-weight: 500;
     }
 
@@ -3232,10 +3232,10 @@ placessidebar.sidebar {
 
     &:selected {
       background-color: $overlay-checked;
-      color: $primary;
+      color: $primary-text;
       font-weight: 500;
 
-      image.sidebar-icon { color: $primary; }
+      image.sidebar-icon { color: $primary-text; }
     }
 
     &:disabled { color: $text-disabled; }
@@ -3260,9 +3260,9 @@ placessidebar.sidebar {
     &.sidebar-placeholder-row { background-color: $overlay-hover; }
 
     &.sidebar-new-bookmark-row {
-      color: $primary;
+      color: $primary-text;
 
-      image.sidebar-icon { color: $primary; }
+      image.sidebar-icon { color: $primary-text; }
     }
 
     &:drop(active) {
@@ -3368,7 +3368,7 @@ paned {
        button {
          @extend %button-flat;
 
-         &, &.text-button:not(:disabled) { color: $primary; }
+         &, &.text-button:not(:disabled) { color: $primary-text; }
        }
      }
    }
@@ -3675,7 +3675,7 @@ button.titlebutton {
 }
 
 %selected_items_color {
-  color: $primary;
+  color: $primary-text;
   background-color: rgba($primary-light, 0.2);
 }
 
@@ -3692,7 +3692,7 @@ button.titlebutton {
  **********************/
 // touch selection handlebars for the Popover.osd above
 cursor-handle {
-  color: $primary;
+  color: $primary-text;
   -gtk-icon-source: -gtk-recolor(url("assets/scalable/cursor-handle-symbolic.svg"));
 
   &.top:dir(ltr), &.bottom:dir(rtl) {
@@ -3778,7 +3778,7 @@ button.emoji-section {
 
   &:checked {
     // background-color: transparent;
-    color: $primary;
+    color: $primary-text;
   }
 
   &:not(:last-child) { margin-right: 0; }

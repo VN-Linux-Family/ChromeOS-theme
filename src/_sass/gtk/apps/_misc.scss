@@ -79,7 +79,7 @@ window.background.chromium {
   > button { border: 1px solid $solid-border; }
 
   > button {
-    color: $primary;
+    color: $primary-text;
 
     &:disabled { color: $text-secondary-disabled; }
   }
@@ -90,7 +90,7 @@ window.background.chromium {
   // Workaround for non-animatable buttons in headerbar
   headerbar button:active { background-color: $overlay-active; }
 
-  spinner { color: $primary; }
+  spinner { color: $primary-text; }
 
   // For text field
   textview.view { background-color: transparent; }

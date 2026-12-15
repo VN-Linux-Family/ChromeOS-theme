@@ -37,7 +37,7 @@ treeview.expander:disabled { -gtk-icon-filter: opacity(0.5); }
 
   &:selected {
     background-color: $overlay-checked;
-    color: $primary;
+    color: $primary-text;
 
     &:hover {
       background-color: $overlay-focus-hover;
@@ -1671,7 +1671,7 @@ treeview.view {
 
     &:checked { -gtk-icon-source: -gtk-icontheme('pan-down-symbolic'); }
 
-    &:selected { color: $primary; }
+    &:selected { color: $primary-text; }
 
     &:disabled { color: $text-secondary-disabled; }
   }
@@ -1723,7 +1723,7 @@ treeview.view {
     box-shadow: none;
     background-color: $base;
     background-clip: border-box;
-    color: $primary;
+    color: $primary-text;
   }
 
   acceleditor > label { background-color: $primary; } // see tests/testaccel to test
@@ -2459,7 +2459,7 @@ switch {
 
   &:checked > slider {
     background-color: $primary;
-    color: $primary;
+    color: $primary-text;
   }
 }
 
@@ -2527,7 +2527,7 @@ radio {
   @extend %ripple;
 
   &:checked, &:indeterminate {
-    color: $primary;
+    color: $primary-text;
 
     &:disabled { color: $text-secondary-disabled; }
   }
@@ -2648,7 +2648,7 @@ treeview.view radio {
 
     &:disabled { color: $text-secondary-disabled; }
 
-    &:checked, &:indeterminate { color: $primary; }
+    &:checked, &:indeterminate { color: $primary-text; }
 
     &:checked:disabled, &:indeterminate:disabled { color: $text-secondary-disabled; }
   }
@@ -2748,7 +2748,7 @@ scale {
     min-width: $slider_size;
     margin: $slider_margin;
     border-radius: 50%;
-    color: $primary;
+    color: $primary-text;
     border: none;
     box-shadow: none;
     background-color: transparent;
@@ -2785,7 +2785,7 @@ scale {
       background-image: -gtk-scaled(url('#{$_url}.png'), url('#{$_url}@2.png')),
                         radial-gradient(circle, $overlay-active 10%, transparent 10%);
       background-size: auto, 0% 0%;
-      color: $primary;
+      color: $primary-text;
       border: none;
       box-shadow: none;
     }
@@ -3312,7 +3312,7 @@ columnview {
   button {
     @extend %button-flat;
 
-    &.text-button:not(:disabled) { color: $primary; }
+    &.text-button:not(:disabled) { color: $primary-text; }
   }
 
   &.frame,
@@ -3457,7 +3457,7 @@ window.dialog.message { // Message Dialog styling
 
       + button { margin-left: $container-padding; }
 
-      &:not(:disabled) { color: $primary; }
+      &:not(:disabled) { color: $primary-text; }
 
       // &.suggested-action:not(:disabled) { color: $suggested; }
 
@@ -3571,7 +3571,7 @@ stacksidebar {
 
     &:selected {
       background-color: $overlay-checked;
-      color: $primary;
+      color: $primary-text;
       font-weight: 500;
     }
 
@@ -3622,7 +3622,7 @@ separator.sidebar {
     &:selected {
       background-color: $overlay-checked;
 
-      &, label, image { color: $primary; }
+      &, label, image { color: $primary-text; }
 
       &:hover {
         background-color: $overlay-focus-hover;
@@ -3691,9 +3691,9 @@ placessidebar {
     &.sidebar-placeholder-row { background-color: $overlay-hover; }
 
     &.sidebar-new-bookmark-row {
-      color: $primary;
+      color: $primary-text;
 
-      image.sidebar-icon { color: $primary; }
+      image.sidebar-icon { color: $primary-text; }
     }
 
     &:drop(active) {
@@ -3812,7 +3812,7 @@ video {
        button {
          @extend %button-flat;
 
-         &, &.text-button:not(:disabled) { color: $primary; }
+         &, &.text-button:not(:disabled) { color: $primary-text; }
        }
      }
    }
@@ -4126,7 +4126,7 @@ windowcontrols {
 }
 
 %selected_items_color {
-  color: $primary;
+  color: $primary-text;
   background-color: rgba($primary-light, 0.2);
 }
 
@@ -4143,7 +4143,7 @@ windowcontrols {
  **********************/
 // touch selection handlebars for the Popover.osd above
 cursor-handle {
-  color: $primary;
+  color: $primary-text;
   -gtk-icon-source: -gtk-recolor(url("assets/scalable/cursor-handle-symbolic.svg"));
 
   &.top:dir(ltr), &.bottom:dir(rtl) {
@@ -4258,7 +4258,7 @@ button.emoji-section {
   border-radius: $corner-radius -$container-padding/2;
 
   &:checked {
-    color: $primary;
+    color: $primary-text;
   }
 }
 
