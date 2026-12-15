@@ -18,7 +18,7 @@ $menuitem-size: 28px;
 //
 
 $corner-radius: 6px;
-$window-radius: $corner-radius + $container-padding / 2;
+$window-radius: 12px; // CaramOS: rounder windows (upstream: $corner-radius + $container-padding / 2)
 $circular-radius: 9999px;
 
 //
